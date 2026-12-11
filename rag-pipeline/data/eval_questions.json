@@ -1,0 +1,14 @@
+[
+ {"question": "How do one-stage detectors differ from two-stage detectors?", "source": "object_detection.md"},
+ {"question": "What metric is used to report detection quality?", "source": "object_detection.md"},
+ {"question": "Why do skip connections help very deep networks?", "source": "transfer_learning.md"},
+ {"question": "What loss should I use when an image can have several labels?", "source": "transfer_learning.md"},
+ {"question": "How is the same person matched across different cameras?", "source": "re_identification.md"},
+ {"question": "What does triplet loss do?", "source": "re_identification.md"},
+ {"question": "How does FGSM create a perturbation?", "source": "adversarial_attacks.md"},
+ {"question": "What is the most common defence against adversarial examples?", "source": "adversarial_attacks.md"},
+ {"question": "What is the difference between early and late fusion?", "source": "multimodal_learning.md"},
+ {"question": "How can a text query retrieve matching images?", "source": "multimodal_learning.md"},
+ {"question": "How does ByteTrack improve association?", "source": "visual_tracking.md"},
+ {"question": "Which metrics measure multi-object tracking errors?", "source": "visual_tracking.md"}
+]

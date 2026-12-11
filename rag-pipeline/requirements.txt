@@ -1,0 +1,9 @@
+numpy
+scikit-learn
+sentence-transformers
+pypdf
+fastapi
+uvicorn
+anthropic
+openai
+pytest
